@@ -1,0 +1,5 @@
+body { font-family: Georgia, serif; max-width: 680px; margin: 0 auto; padding: 20px; line-height: 1.6; color: #1f2d2b; background: #fbf8f1; }
+h1, h2 { color: #1d6461; }
+nav { margin-bottom: 24px; padding-bottom: 10px; border-bottom: 1px solid #c9d8d5; }
+nav a { margin-right: 12px; color: #1d6461; }
+footer { margin-top: 32px; font-size: 0.9em; color: #556; }
