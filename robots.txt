@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ivnson.github.io/Posicionamiento-SEO-/sitemap.xml
